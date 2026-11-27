@@ -1,0 +1,167 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
+  --color-surface: var(--token-surface);
+  --color-surface-dim: var(--token-surface-dim);
+  --color-surface-base: var(--token-surface-base);
+  --color-surface-elevated: var(--token-surface-elevated);
+  --color-surface-card: var(--token-surface-card);
+  --color-surface-container: var(--token-surface-container);
+  --color-surface-container-low: var(--token-surface-container-low);
+  --color-surface-container-high: var(--token-surface-container-high);
+  --color-surface-container-highest: var(--token-surface-container-highest);
+  --color-surface-container-lowest: var(--token-surface-container-lowest);
+  --color-surface-variant: var(--token-surface-variant);
+  --color-surface-bright: var(--token-surface-bright);
+
+  --color-on-surface: var(--token-on-surface);
+  --color-on-surface-variant: var(--token-on-surface-variant);
+  --color-outline: var(--token-outline);
+  --color-outline-variant: var(--token-outline-variant);
+
+  --color-primary: var(--token-primary);
+  --color-on-primary: var(--token-on-primary);
+  --color-primary-container: var(--token-primary-container);
+  --color-on-primary-container: var(--token-on-primary-container);
+  --color-primary-fixed: var(--token-primary-fixed);
+  --color-inverse-primary: var(--token-inverse-primary);
+
+  --color-secondary: var(--token-secondary);
+  --color-on-secondary: var(--token-on-secondary);
+  --color-secondary-container: var(--token-secondary-container);
+  --color-on-secondary-container: var(--token-on-secondary-container);
+  --color-secondary-fixed: var(--token-secondary-fixed);
+  --color-on-secondary-fixed: var(--token-on-secondary-fixed);
+  --color-secondary-fixed-variant: var(--token-secondary-fixed-variant);
+
+  --color-tertiary: var(--token-tertiary);
+  --color-tertiary-container: var(--token-tertiary-container);
+  --color-error: var(--token-error);
+  --color-error-container: var(--token-error-container);
+}
+
+:root {
+  --token-surface: #f4f6fc;
+  --token-surface-dim: #e8ecf7;
+  --token-surface-base: #ffffff;
+  --token-surface-elevated: #ffffff;
+  --token-surface-card: #ffffff;
+  --token-surface-container: #edf0fa;
+  --token-surface-container-low: #f8f9fd;
+  --token-surface-container-high: #e3e7f4;
+  --token-surface-container-highest: #d7dcf0;
+  --token-surface-container-lowest: #ffffff;
+  --token-surface-variant: #dfe3f0;
+  --token-surface-bright: #ffffff;
+
+  --token-on-surface: #141724;
+  --token-on-surface-variant: #4f546b;
+  --token-outline: #6c728a;
+  --token-outline-variant: #ccd2e3;
+
+  --token-primary: #3a4bdf;
+  --token-on-primary: #ffffff;
+  --token-primary-container: #5b6cff;
+  --token-on-primary-container: #ffffff;
+  --token-primary-fixed: #dfe0ff;
+  --token-inverse-primary: #3a4bdf;
+
+  --token-secondary: #9c6800;
+  --token-on-secondary: #ffffff;
+  --token-secondary-container: #feb300;
+  --token-on-secondary-container: #3a2400;
+  --token-secondary-fixed: #ffdeac;
+  --token-on-secondary-fixed: #281900;
+  --token-secondary-fixed-variant: #604100;
+
+  --token-tertiary: #b84a27;
+  --token-tertiary-container: #df714e;
+  --token-error: #ba1a1a;
+  --token-error-container: #ffdad6;
+}
+
+.dark {
+  --token-surface: #11131c;
+  --token-surface-dim: #11131c;
+  --token-surface-base: #0f111a;
+  --token-surface-elevated: #171a26;
+  --token-surface-card: #1e2233;
+  --token-surface-container: #1d1f29;
+  --token-surface-container-low: #191b24;
+  --token-surface-container-high: #282933;
+  --token-surface-container-highest: #32343e;
+  --token-surface-container-lowest: #0c0e17;
+  --token-surface-variant: #32343e;
+  --token-surface-bright: #373943;
+
+  --token-on-surface: #e1e1ef;
+  --token-on-surface-variant: #c5c5d8;
+  --token-outline: #8f8fa1;
+  --token-outline-variant: #454655;
+
+  --token-primary: #bdc2ff;
+  --token-on-primary: #00149e;
+  --token-primary-container: #7886ff;
+  --token-on-primary-container: #00118c;
+  --token-primary-fixed: #dfe0ff;
+  --token-inverse-primary: #3a4bdf;
+
+  --token-secondary: #ffd799;
+  --token-on-secondary: #432c00;
+  --token-secondary-container: #feb300;
+  --token-on-secondary-container: #6a4800;
+  --token-secondary-fixed: #ffdeac;
+  --token-on-secondary-fixed: #281900;
+  --token-secondary-fixed-variant: #604100;
+
+  --token-tertiary: #ffb59e;
+  --token-tertiary-container: #df714e;
+  --token-error: #ffb4ab;
+  --token-error-container: #93000a;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
+    background-color: var(--token-surface);
+    color: var(--token-on-surface);
+    overscroll-behavior-y: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

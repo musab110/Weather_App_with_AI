@@ -1,0 +1,450 @@
+<!DOCTYPE html><html class="dark" dir="rtl" lang="ar" style="width: 390px; height: 1528px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<meta content="mobile_stack" name="shell-type">
+<title>الإعدادات والملف الشخصي</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+    @layer base {
+      html, body { width: 100vw; margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+      .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined' !important;
+      font-weight: normal;
+      font-style: normal;
+      line-height: 1;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      font-feature-settings: 'liga';
+    }
+    body {
+      min-height: max(884px, 100dvh);
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+      background-color: #11131c;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-card": "#1e2233",
+            "primary-fixed": "#dfe0ff",
+            "surface-dim": "#11131c",
+            "on-tertiary-fixed": "#3a0b00",
+            "surface-tint": "#bdc2ff",
+            "secondary-fixed-dim": "#ffba38",
+            "tertiary-fixed": "#ffdbd0",
+            "surface-container-high": "#282933",
+            "surface-bright": "#373943",
+            "tertiary": "#ffb59e",
+            "secondary-container": "#feb300",
+            "inverse-on-surface": "#2e303a",
+            "on-primary-container": "#00118c",
+            "primary-container": "#7886ff",
+            "on-secondary-container": "#6a4800",
+            "on-primary-fixed-variant": "#192dc8",
+            "on-surface": "#e1e1ef",
+            "primary": "#bdc2ff",
+            "on-tertiary-fixed-variant": "#7f2a0d",
+            "surface-variant": "#32343e",
+            "error": "#ffb4ab",
+            "on-primary-fixed": "#000965",
+            "on-tertiary": "#5e1700",
+            "surface-container-highest": "#32343e",
+            "tertiary-fixed-dim": "#ffb59e",
+            "surface-container-lowest": "#0c0e17",
+            "on-surface-variant": "#c5c5d8",
+            "on-secondary-fixed": "#281900",
+            "surface": "#11131c",
+            "on-tertiary-container": "#521300",
+            "on-background": "#e1e1ef",
+            "on-error": "#690005",
+            "surface-container": "#1d1f29",
+            "on-error-container": "#ffdad6",
+            "on-primary": "#00149e",
+            "error-container": "#93000a",
+            "surface-base": "#0f111a",
+            "surface-elevated": "#171a26",
+            "on-secondary": "#432c00",
+            "surface-container-low": "#191b24",
+            "inverse-primary": "#3a4bdf",
+            "outline": "#8f8fa1",
+            "tertiary-container": "#df714e",
+            "on-secondary-fixed-variant": "#604100",
+            "primary-fixed-dim": "#bdc2ff",
+            "background": "#11131c",
+            "inverse-surface": "#e1e1ef",
+            "secondary-fixed": "#ffdeac",
+            "outline-variant": "#454655",
+            "secondary": "#ffd799"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "title-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "headline-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "label-sm": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "label-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "display-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "display-lg-mobile": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "body-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "title-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "body-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+            "display-lg-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md flex flex-col antialiased selection:bg-primary selection:text-on-primary">
+<!-- Top App Bar - Pitch Dark with Crisp Light Typography -->
+<header class="fixed top-0 inset-x-0 z-50 bg-[#11131c]/90 backdrop-blur-xl border-b border-surface-container-high/60 pt-safe">
+<div class="h-16 px-margin flex items-center justify-between">
+<button aria-label="رجوع" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high active:scale-95 transition-all" onclick="history.back()">
+<span class="material-symbols-outlined text-2xl text-on-surface">arrow_forward</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-white font-bold truncate"><h1 class="font-title-lg text-title-lg text-on-surface truncate" style="--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; --tw-text-opacity: 1; color: rgb(25, 28, 30); background-color: rgba(248, 249, 252, 0.85); user-select: text !important; outline: none !important; box-shadow: none !important;">الإعـــدادت</h1></h1>
+<div class="w-10 h-10"></div>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-20 pb-safe bg-[#11131c] min-h-screen">
+<div class="flex flex-col w-full pb-10 space-y-5">
+<!-- بطاقة الملف الشخصي الفاخرة (Dark Card Surface #191b24) -->
+<div class="relative overflow-hidden rounded-2xl bg-[#191b24] border border-outline-variant/30 p-5 shadow-2xl transition-all duration-300">
+<!-- خلفية مضيئة ولمسة متوهجة كحلية داكنة -->
+<div class="absolute -top-16 -left-16 w-44 h-44 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-16 -right-16 w-36 h-36 rounded-full bg-secondary-container/15 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex items-start justify-between">
+<div class="flex items-center space-x-3.5 space-x-reverse min-w-0">
+<!-- الرمز التعريفي المتوهج مع الشارة -->
+<div class="relative flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-gradient-to-tr from-primary to-primary-container p-0.5 shadow-lg shadow-primary-container/30">
+<div class="w-full h-full rounded-full bg-[#0f111a] flex items-center justify-center">
+<span class="font-headline-md text-headline-md text-primary font-bold select-none">ع</span>
+</div>
+</div>
+<!-- شارة عضو مميز -->
+<div class="absolute -bottom-1 -left-1 bg-secondary-container text-on-secondary-container w-6 h-6 rounded-full flex items-center justify-center shadow-md text-xs" title="عضو مميز">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+</div>
+<!-- تفاصيل المستخدم -->
+<div class="min-w-0 flex flex-col">
+<div class="flex items-center space-x-2 space-x-reverse">
+<h2 class="font-title-lg text-title-lg text-white font-bold truncate">عبدالله السعيد</h2>
+<span class="px-2 py-0.5 rounded-full text-[11px] font-label-sm bg-secondary/15 text-secondary border border-secondary/20 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+              مميز
+            </span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant truncate mt-0.5">abdullah@example.com</span>
+</div>
+</div>
+<!-- زر تعديل الملف -->
+<button aria-label="تعديل الملف الشخصي" class="w-9 h-9 rounded-full bg-[#222533] border border-outline-variant/30 hover:bg-surface-bright text-on-surface-variant hover:text-white flex items-center justify-center transition-all active:scale-90 flex-shrink-0">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+<!-- شبكة الإحصائيات المصغرة السريعة (Elevated Dark #222533) -->
+<div class="grid grid-cols-3 gap-2.5 mt-5">
+<div class="rounded-xl bg-[#222533] border border-outline-variant/20 p-3 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-1 text-xl">location_city</span>
+<span class="font-headline-md text-title-md text-white font-bold leading-tight">5</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">مدن محفوظة</span>
+</div>
+<div class="rounded-xl bg-[#222533] border border-outline-variant/20 p-3 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-secondary mb-1 text-xl" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+<span class="font-headline-md text-title-md text-white font-bold leading-tight">128</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">محادثة ذكية</span>
+</div>
+<div class="rounded-xl bg-[#222533] border border-outline-variant/20 p-3 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-tertiary mb-1 text-xl">notifications_active</span>
+<span class="font-headline-md text-title-md text-white font-bold leading-tight">2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">تنبيهات نشطة</span>
+</div>
+</div>
+</div>
+<!-- القسم 1: إعدادات الطقس والتنبيهات -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center space-x-2 space-x-reverse px-1">
+<span class="material-symbols-outlined text-primary text-xl">thermostat</span>
+<h3 class="font-title-md text-title-md text-white font-semibold">إعدادات الطقس والتنبيهات</h3>
+</div>
+<div class="rounded-2xl bg-[#191b24] border border-outline-variant/30 p-4 space-y-4 shadow-md">
+<!-- محدد وحدة قياس الحرارة -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">وحدة قياس الحرارة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">التبديل بين الدرجة المئوية والفهرنهايت</span>
+</div>
+<div class="inline-flex p-1 rounded-full bg-[#11131c] border border-outline-variant/30" role="radiogroup">
+<button class="px-3.5 py-1 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-white font-semibold shadow-md shadow-primary-container/30" id="temp-c" onclick="toggleTemp('c')">
+            C° مئوية
+          </button>
+<button class="px-3.5 py-1 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-white font-medium" id="temp-f" onclick="toggleTemp('f')">
+            F° فهرنهايت
+          </button>
+</div>
+</div>
+<!-- الموقع التلقائي (GPS) -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-10 h-10 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">my_location</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">تحديد الموقع التلقائي (GPS)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">تحديث الطقس بحسب موقعك الراهن بدقة</span>
+</div>
+</div>
+<button aria-checked="true" class="w-12 h-6 rounded-full p-0.5 bg-primary-container transition-colors duration-200 focus:outline-none flex items-center justify-end" onclick="this.classList.toggle('bg-primary-container'); this.classList.toggle('bg-surface-variant'); this.firstElementChild.classList.toggle('translate-x-[-1.5rem]');" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-white shadow-md block transform transition-transform"></span>
+</button>
+</div>
+<!-- تنبيهات الطقس والأمطار -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/20 text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">rainy</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">تنبيهات الطقس والأمطار المفاجئة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">إشعارات فورية بالتقلبات والفرص المطرية</span>
+</div>
+</div>
+<button aria-checked="true" class="w-12 h-6 rounded-full p-0.5 bg-primary-container transition-colors duration-200 focus:outline-none flex items-center justify-end" onclick="this.classList.toggle('bg-primary-container'); this.classList.toggle('bg-surface-variant'); this.firstElementChild.classList.toggle('translate-x-[-1.5rem]');" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-white shadow-md block transform transition-transform"></span>
+</button>
+</div>
+</div>
+</div>
+<!-- القسم 2: المساعد المناخي الذكي -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center space-x-2 space-x-reverse px-1">
+<span class="material-symbols-outlined text-secondary text-xl" style="font-variation-settings: &quot;FILL&quot; 1;">neurology</span>
+<h3 class="font-title-md text-title-md text-white font-semibold">المساعد المناخي الذكي</h3>
+</div>
+<div class="rounded-2xl bg-[#191b24] border border-outline-variant/30 p-4 space-y-4 shadow-md">
+<!-- أسلوب المحادثة والإجابات -->
+<div class="flex items-center justify-between active:scale-[0.99] transition-transform cursor-pointer">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center flex-shrink-0">
+<svg class="w-5 h-5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M17.5 4.5l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5-1.5-.5 1.5-.5z"></path></svg>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">أسلوب المحادثة والإجابات</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">اقتراحات مختصرة وذكية</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">chevron_left</span>
+</div>
+<!-- سجل الاستفسارات والمحادثات -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-10 h-10 rounded-xl bg-[#222533] text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">history</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">سجل المحادثات الذكية</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الاحتفاظ بأسئلتك المناخية وتوصيات الملابس</span>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-error-container/30 border border-error/30 text-error hover:bg-error-container/50 font-label-sm text-label-sm font-semibold transition-all active:scale-95 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete_outline</span>
+          مسح السجل
+        </button>
+</div>
+</div>
+</div>
+<!-- القسم 3: المظهر والتطبيق -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center space-x-2 space-x-reverse px-1">
+<span class="material-symbols-outlined text-primary text-xl">palette</span>
+<h3 class="font-title-md text-title-md text-white font-semibold">المظهر والتطبيق</h3>
+</div>
+<div class="rounded-2xl bg-[#191b24] border border-outline-variant/30 p-4 space-y-4 shadow-md">
+<!-- وضع المظهر (ثلاثي) -->
+<div class="flex flex-col space-y-2.5">
+<span class="font-body-md text-body-md text-white font-medium">سمة الواجهة</span>
+<div class="grid grid-cols-3 gap-2 p-1 rounded-xl bg-[#11131c] border border-outline-variant/30">
+<button class="py-2 px-3 rounded-lg flex items-center justify-center gap-1.5 text-on-surface-variant hover:text-white font-label-md transition-all" id="theme-light" onclick="setThemeOption('light')">
+<span class="material-symbols-outlined text-base">light_mode</span>
+<span class="font-label-sm text-label-sm">فاتح</span>
+</button>
+<!-- داكن selected with primary-container highlight -->
+<button class="py-2 px-3 rounded-lg flex items-center justify-center gap-1.5 bg-primary-container text-white shadow-lg shadow-primary-container/30 font-semibold transition-all" id="theme-dark" onclick="setThemeOption('dark')">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: &quot;FILL&quot; 1;">dark_mode</span>
+<span class="font-label-sm text-label-sm">داكن</span>
+</button>
+<button class="py-2 px-3 rounded-lg flex items-center justify-center gap-1.5 text-on-surface-variant hover:text-white font-label-md transition-all" id="theme-auto" onclick="setThemeOption('auto')">
+<span class="material-symbols-outlined text-base">brightness_auto</span>
+<span class="font-label-sm text-label-sm">تلقائي</span>
+</button>
+</div>
+</div>
+<!-- لغة التطبيق -->
+<div class="flex items-center justify-between pt-1 active:scale-[0.99] transition-transform cursor-pointer">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-10 h-10 rounded-xl bg-[#222533] text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">language</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">لغة التطبيق</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">العربية (الافتراضية)</span>
+</div>
+</div>
+<div class="flex items-center space-x-1.5 space-x-reverse text-on-surface-variant">
+<span class="font-label-sm text-label-sm text-primary font-medium">العربية</span>
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</div>
+</div>
+<!-- مساحة التخزين المؤقت -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-10 h-10 rounded-xl bg-[#222533] text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xl">cleaning_services</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-white font-medium">مساحة التخزين المؤقت</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="cache-size">42 ميجابايت مستخدمة</span>
+</div>
+</div>
+<button class="px-3.5 py-1.5 rounded-full bg-[#222533] hover:bg-surface-bright text-white border border-outline-variant/30 font-label-sm text-label-sm font-semibold transition-all active:scale-95 flex items-center gap-1" onclick="clearCache()">
+<span class="material-symbols-outlined text-sm">refresh</span>
+          تفريغ
+        </button>
+</div>
+</div>
+</div>
+<!-- القسم 4: الدعم والحساب -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center space-x-2 space-x-reverse px-1">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">support_agent</span>
+<h3 class="font-title-md text-title-md text-white font-semibold">الدعم والحساب</h3>
+</div>
+<div class="rounded-2xl bg-[#191b24] border border-outline-variant/30 divide-y divide-outline-variant/20 overflow-hidden shadow-md">
+<!-- سياسة الخصوصية والشروط -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-[#222533]/50 transition-colors text-right">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-9 h-9 rounded-lg bg-[#222533] text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">shield</span>
+</div>
+<span class="font-body-md text-body-md text-white font-medium">سياسة الخصوصية وشروط الخدمة</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">chevron_left</span>
+</button>
+<!-- المساعدة وشاركنا ملاحظاتك -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-[#222533]/50 transition-colors text-right">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-9 h-9 rounded-lg bg-[#222533] text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">help_outline</span>
+</div>
+<span class="font-body-md text-body-md text-white font-medium">مركز المساعدة وملاحظاتك</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">chevron_left</span>
+</button>
+<!-- مشاركة التطبيق -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-[#222533]/50 transition-colors text-right">
+<div class="flex items-center space-x-3 space-x-reverse">
+<div class="w-9 h-9 rounded-lg bg-[#222533] text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">share</span>
+</div>
+<span class="font-body-md text-body-md text-white font-medium">مشاركة التطبيق مع الأصدقاء</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">chevron_left</span>
+</button>
+</div>
+<!-- زر تسجيل الخروج الأنيق والتحذيري الخافت -->
+<button class="w-full mt-3 py-3.5 px-4 rounded-2xl bg-error-container/20 border border-error/30 hover:bg-error-container/30 active:scale-[0.98] transition-all flex items-center justify-center space-x-2 space-x-reverse text-error font-title-md text-title-md font-semibold">
+<span class="material-symbols-outlined text-xl">logout</span>
+<span>تسجيل الخروج من الحساب</span>
+</button>
+</div>
+<!-- التذييل السفلي الودود -->
+<div class="pt-3 pb-2 flex flex-col items-center justify-center text-center space-y-1">
+<div class="flex items-center space-x-1.5 space-x-reverse text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-primary">طقس وشات</span>
+<span>•</span>
+<span>الإصدار 1.2.0</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline flex items-center justify-center gap-1">تم التصميم بواسطة م/مصعب الجعشني ❤️</span>
+</div>
+</div>
+<script>
+  function toggleTemp(unit) {
+    const btnC = document.getElementById('temp-c');
+    const btnF = document.getElementById('temp-f');
+    if (unit === 'c') {
+      btnC.className = 'px-3.5 py-1 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-white font-semibold shadow-md shadow-primary-container/30';
+      btnF.className = 'px-3.5 py-1 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-white font-medium';
+    } else {
+      btnF.className = 'px-3.5 py-1 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-white font-semibold shadow-md shadow-primary-container/30';
+      btnC.className = 'px-3.5 py-1 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-white font-medium';
+    }
+  }
+
+  function setThemeOption(theme) {
+    const light = document.getElementById('theme-light');
+    const dark = document.getElementById('theme-dark');
+    const auto = document.getElementById('theme-auto');
+    const activeClass = 'py-2 px-3 rounded-lg flex items-center justify-center gap-1.5 bg-primary-container text-white shadow-lg shadow-primary-container/30 font-semibold transition-all';
+    const inactiveClass = 'py-2 px-3 rounded-lg flex items-center justify-center gap-1.5 text-on-surface-variant hover:text-white font-label-md transition-all';
+
+    [light, dark, auto].forEach(el => el.className = inactiveClass);
+    if (theme === 'light') light.className = activeClass;
+    if (theme === 'dark') dark.className = activeClass;
+    if (theme === 'auto') auto.className = activeClass;
+  }
+
+  function clearCache() {
+    const el = document.getElementById('cache-size');
+    el.innerText = '0 ميجابايت (تم التفريغ)';
+    el.classList.add('text-secondary');
+  }
+</script>
+</main>
+
+
+</body></html>

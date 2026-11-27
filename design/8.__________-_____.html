@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>8. الرئيسية - داكن</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { width: 100vw; margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+      .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined' !important;
+      font-weight: normal;
+      font-style: normal;
+      line-height: 1;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      font-feature-settings: 'liga';
+    }
+    body {
+      min-height: max(884px, 100dvh);
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-card": "#232530",
+          "primary-fixed": "#dfe0ff",
+          "surface-dim": "#11131c",
+          "on-tertiary-fixed": "#3a0b00",
+          "surface-tint": "#bdc2ff",
+          "secondary-fixed-dim": "#ffba38",
+          "tertiary-fixed": "#ffdbd0",
+          "surface-container-high": "#282933",
+          "surface-bright": "#373943",
+          "tertiary": "#ffb59e",
+          "secondary-container": "#feb300",
+          "inverse-on-surface": "#2e303a",
+          "on-primary-container": "#00118c",
+          "primary-container": "#7886ff",
+          "on-secondary-container": "#6a4800",
+          "on-primary-fixed-variant": "#192dc8",
+          "on-surface": "#e1e1ef",
+          "primary": "#bdc2ff",
+          "on-tertiary-fixed-variant": "#7f2a0d",
+          "surface-variant": "#32343e",
+          "error": "#ffb4ab",
+          "on-primary-fixed": "#000965",
+          "on-tertiary": "#5e1700",
+          "surface-container-highest": "#32343e",
+          "tertiary-fixed-dim": "#ffb59e",
+          "surface-container-lowest": "#0c0e17",
+          "on-surface-variant": "#c5c5d8",
+          "on-secondary-fixed": "#281900",
+          "surface": "#11131c",
+          "on-tertiary-container": "#521300",
+          "on-background": "#e1e1ef",
+          "on-error": "#690005",
+          "surface-container": "#1d1f29",
+          "on-error-container": "#ffdad6",
+          "on-primary": "#00149e",
+          "error-container": "#93000a",
+          "surface-base": "#0f111a",
+          "surface-elevated": "#171a26",
+          "on-secondary": "#432c00",
+          "surface-container-low": "#191b24",
+          "inverse-primary": "#3a4bdf",
+          "outline": "#8f8fa1",
+          "tertiary-container": "#df714e",
+          "on-secondary-fixed-variant": "#604100",
+          "primary-fixed-dim": "#bdc2ff",
+          "background": "#11131c",
+          "inverse-surface": "#e1e1ef",
+          "secondary-fixed": "#ffdeac",
+          "outline-variant": "#454655",
+          "secondary": "#ffd799"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "space-lg": "1.5rem",
+          "space-md": "1rem",
+          "gutter": "1rem",
+          "space-xl": "2rem",
+          "space-xs": "0.25rem",
+          "margin": "1.25rem"
+        },
+        "fontFamily": {
+          "headline-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "display-lg-mobile": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "title-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "label-sm": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "display-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "headline-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "label-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "body-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "body-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+          "title-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"]
+        },
+        "fontSize": {
+          "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "600" }],
+          "display-lg-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+          "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+          "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+          "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+          "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+          "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+          "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+          "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+          "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }]
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col antialiased selection:bg-primary/30 min-h-screen">
+<!-- Top App Bar -->
+<header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl border-b border-outline-variant/30 pt-safe">
+<div class="h-16 px-margin flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<button aria-label="الملف الشخصي" class="w-10 h-10 rounded-full bg-surface-container-high/80 text-primary flex items-center justify-center hover:bg-surface-variant active:scale-95 transition-all border border-outline-variant/40">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+</svg>
+</button>
+</div>
+<h1 class="font-title-lg text-title-lg text-on-surface truncate">Weather Home</h1>
+<button aria-label="رجوع" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high active:scale-95 transition-all" onclick="history.back()">
+<svg class="w-5 h-5 fill-current transform scale-x-[-1]" viewbox="0 0 24 24">
+<path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"></path>
+</svg>
+</button>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-20 pb-safe bg-surface min-h-screen">
+<div class="flex flex-col w-full gap-space-lg pb-24">
+<!-- Weather Hero Card (Maintained styling adapted to dark mode context) -->
+<section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-secondary-container/95 via-secondary-fixed to-[#ffd285] p-5 shadow-lg shadow-black/40 text-on-secondary-fixed">
+<div class="absolute -top-12 -left-12 w-48 h-48 rounded-full bg-white/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -right-8 w-44 h-44 rounded-full bg-amber-400/25 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex items-start justify-between gap-gutter">
+<!-- Text Info -->
+<div class="flex flex-col gap-1 min-w-0">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#11131c]/25 backdrop-blur-md w-fit border border-black/10">
+<svg class="w-4 h-4 text-secondary-fixed-variant shrink-0 fill-current" viewbox="0 0 24 24">
+<path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed font-medium truncate">الرياض، المملكة العربية السعودية</span>
+</div>
+<div class="mt-2 flex items-baseline gap-2">
+<span class="font-display-lg-mobile text-[48px] font-bold tracking-tight text-on-secondary-fixed leading-none">28°</span>
+<span class="font-title-md text-title-md text-on-secondary-fixed-variant font-medium">مئوية</span>
+</div>
+<p class="font-title-lg text-title-lg font-semibold text-on-secondary-fixed mt-1">مشمس وصافٍ</p>
+<p class="font-body-md text-body-md text-on-secondary-fixed-variant">العظمى 31° • الصغرى 19°</p>
+</div>
+<!-- Sun Visual Graphic -->
+<div class="relative flex items-center justify-center w-24 h-24 shrink-0 mt-1">
+<div class="absolute inset-0 rounded-full bg-amber-400/35 blur-xl animate-pulse"></div>
+<svg aria-hidden="true" class="w-24 h-24 drop-shadow-md" viewbox="0 0 100 100">
+<g transform="translate(50,50)">
+<g>
+<animatetransform attributename="transform" dur="30s" from="0" repeatcount="indefinite" to="360" type="rotate"></animatetransform>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="0" x2="0" y1="-42" y2="-32"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="0" x2="0" y1="32" y2="42"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="-42" x2="-32" y1="0" y2="0"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="32" x2="42" y1="0" y2="0"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="-30" x2="-23" y1="-30" y2="-23"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="23" x2="30" y1="23" y2="30"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="-30" x2="-23" y1="30" y2="23"></line>
+<line stroke="#7e5700" stroke-linecap="round" stroke-width="4.5" x1="23" x2="30" y1="-23" y2="-30"></line>
+</g>
+<circle cx="0" cy="0" fill="#f59e0b" r="21"></circle>
+<circle cx="-5" cy="-5" fill="#fde68a" opacity="0.6" r="7"></circle>
+</g>
+</svg>
+</div>
+</div>
+<!-- Weather Stats Strip -->
+<div class="relative z-10 mt-5 grid grid-cols-3 gap-2 rounded-2xl bg-[#11131c]/60 backdrop-blur-md p-3 text-on-surface border border-white/10 shadow-xs">
+<!-- Humidity -->
+<div class="flex flex-col items-center justify-center gap-1 py-1">
+<svg class="w-5 h-5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الرطوبة</span>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">22%</span>
+</div>
+<!-- Wind -->
+<div class="flex flex-col items-center justify-center gap-1 py-1 border-x border-outline-variant/40">
+<svg class="w-5 h-5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M14.5 17c0 1.65-1.35 3-3 3s-3-1.35-3-3h2c0 .55.45 1 1 1s1-.45 1-1-.45-1-1-1H2v-2h9.5c1.65 0 3 1.35 3 3zm4.5-9c0 1.65-1.35 3-3 3H2v-2h14c.55 0 1-.45 1-1s-.45-1-1-1-1 .45-1 1h-2c0-1.65 1.35-3 3-3s3 1.35 3 3zm-2.5 4c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5H2v-2h14.5c.28 0 .5-.22.5-.5s-.22-.5-.5-.5H9v-2h7.5z"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الرياح</span>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">14 كم/س</span>
+</div>
+<!-- UV Index -->
+<div class="flex flex-col items-center justify-center gap-1 py-1">
+<svg class="w-5 h-5 text-secondary fill-current" viewbox="0 0 24 24">
+<path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الأشعة</span>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">عالية</span>
+</div>
+</div>
+</section>
+<!-- Nearby Places Section -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<svg class="w-6 h-6 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M12 10.9c-.61 0-1.1.49-1.1 1.1s.49 1.1 1.1 1.1c.61 0 1.1-.49 1.1-1.1s-.49-1.1-1.1-1.1zM12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm2.19 12.19L6.5 17.5l3.31-7.69L17.5 6.5l-3.31 7.69z"></path>
+</svg>
+<h2 class="font-headline-md text-headline-md text-on-surface">أماكن قريبة</h2>
+</div>
+<span class="px-3.5 py-1 rounded-full bg-primary/15 text-primary font-label-lg text-label-lg font-semibold border border-primary/20" id="radius-badge">10 كم</span>
+</div>
+<!-- Filter Radius Card -->
+<div class="rounded-2xl bg-surface-container-low p-space-md shadow-xs border border-outline-variant/30 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<label class="font-body-md text-body-md text-on-surface" for="radius-slider">نطاق البحث عن الأماكن</label>
+<span class="font-label-sm text-label-sm text-outline">5 - 20 كم</span>
+</div>
+<input class="w-full h-2 rounded-full bg-surface-container-high accent-primary-container cursor-pointer" id="radius-slider" max="20" min="5" step="1" type="range" value="10"/>
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>5 كم</span>
+<span>10 كم</span>
+<span>15 كم</span>
+<span>20 كم</span>
+</div>
+</div>
+<!-- Cards List -->
+<div class="flex flex-col gap-space-sm" id="places-list">
+<!-- Restaurant Card -->
+<article class="place-card flex items-center justify-between gap-gutter rounded-2xl bg-surface-card p-space-md shadow-sm border border-outline-variant/25 hover:border-outline/40 transition-all" data-distance="1.2">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-2xl bg-[#feb300]/15 text-[#ffd799] border border-[#feb300]/30 flex items-center justify-center shrink-0">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface truncate">مطعم التراس الذهبي</h3>
+<span class="font-body-md text-body-md text-on-surface-variant">مطعم • مأكولات شرقية</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/60 text-on-surface-variant shrink-0 border border-outline-variant/20">
+<svg class="w-3.5 h-3.5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"></path>
+</svg>
+<span class="font-label-sm text-label-sm font-medium">1.2 كم</span>
+</div>
+</article>
+<!-- Cafe Card -->
+<article class="place-card flex items-center justify-between gap-gutter rounded-2xl bg-surface-card p-space-md shadow-sm border border-outline-variant/25 hover:border-outline/40 transition-all" data-distance="2.4">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-2xl bg-[#df714e]/20 text-[#ffb59e] border border-[#df714e]/30 flex items-center justify-center shrink-0">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface truncate">مقهى سحابة</h3>
+<span class="font-body-md text-body-md text-on-surface-variant">مقهى • قهوة مختصة</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/60 text-on-surface-variant shrink-0 border border-outline-variant/20">
+<svg class="w-3.5 h-3.5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"></path>
+</svg>
+<span class="font-label-sm text-label-sm font-medium">2.4 كم</span>
+</div>
+</article>
+<!-- Pharmacy Card -->
+<article class="place-card flex items-center justify-between gap-gutter rounded-2xl bg-surface-card p-space-md shadow-sm border border-outline-variant/25 hover:border-outline/40 transition-all" data-distance="3.8">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-2xl bg-[#7886ff]/20 text-[#bdc2ff] border border-[#7886ff]/35 flex items-center justify-center shrink-0">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M21 5h-2.64l1.14-3.14L17.62 1l-1.46 4H7.84L6.38 1 4.5 1.86 5.64 5H3c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V11h1c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zM6 19V11h12v8H6zm5-6h2v2h2v2h-2v2h-2v-2H9v-2h2v-2z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface truncate">صيدلية النور الحديثة</h3>
+<span class="font-body-md text-body-md text-on-surface-variant">صيدلية • مفتوح 24 ساعة</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/60 text-on-surface-variant shrink-0 border border-outline-variant/20">
+<svg class="w-3.5 h-3.5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"></path>
+</svg>
+<span class="font-label-sm text-label-sm font-medium">3.8 كم</span>
+</div>
+</article>
+<!-- Hospital Card -->
+<article class="place-card flex items-center justify-between gap-gutter rounded-2xl bg-surface-card p-space-md shadow-sm border border-outline-variant/25 hover:border-outline/40 transition-all" data-distance="6.5">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-2xl bg-[#93000a]/35 text-[#ffb4ab] border border-[#ffb4ab]/30 flex items-center justify-center shrink-0">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface truncate">مستشفى الأمل التخصصي</h3>
+<span class="font-body-md text-body-md text-on-surface-variant">مستشفى • طوارئ ورعاية</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/60 text-on-surface-variant shrink-0 border border-outline-variant/20">
+<svg class="w-3.5 h-3.5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"></path>
+</svg>
+<span class="font-label-sm text-label-sm font-medium">6.5 كم</span>
+</div>
+</article>
+<!-- Hidden Card for slider demo -->
+<article class="place-card hidden flex items-center justify-between gap-gutter rounded-2xl bg-surface-card p-space-md shadow-sm border border-outline-variant/25 hover:border-outline/40 transition-all" data-distance="12.4">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-2xl bg-[#feb300]/15 text-[#ffd799] border border-[#feb300]/30 flex items-center justify-center shrink-0">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface truncate">واحة النخيل للمشويات</h3>
+<span class="font-body-md text-body-md text-on-surface-variant">مطعم • جلسات خارجية</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/60 text-on-surface-variant shrink-0 border border-outline-variant/20">
+<svg class="w-3.5 h-3.5 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z"></path>
+</svg>
+<span class="font-label-sm text-label-sm font-medium">12.4 كم</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Clean, Elegant AI Floating Action Button -->
+<button aria-label="دردشة ذكية" class="fixed bottom-6 left-5 z-40 flex items-center gap-2.5 px-5 py-3 rounded-full bg-gradient-to-r from-primary-container to-[#3a4bdf] text-white shadow-xl shadow-primary-container/25 border border-white/20 active:scale-95 transition-all focus:outline-none" id="ai-chat-fab" type="button">
+<svg class="w-5 h-5 fill-current shrink-0" viewbox="0 0 24 24">
+<path d="M19 9l1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"></path>
+</svg>
+<span class="font-label-lg text-label-lg font-semibold tracking-wide">دردشة ذكية</span>
+</button>
+</div>
+<script>
+      (function () {
+        const slider = document.getElementById('radius-slider');
+        const badge = document.getElementById('radius-badge');
+        const cards = document.querySelectorAll('.place-card');
+
+        if (slider && badge) {
+          slider.addEventListener('input', function () {
+            const radius = parseFloat(this.value);
+            badge.textContent = radius + ' كم';
+
+            cards.forEach(function (card) {
+              const dist = parseFloat(card.getAttribute('data-distance'));
+              if (dist <= radius) {
+                card.classList.remove('hidden');
+              } else {
+                card.classList.add('hidden');
+              }
+            });
+          });
+        }
+      })();
+    </script>
+</main>
+</body></html>

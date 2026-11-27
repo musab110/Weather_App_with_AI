@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_stack" name="shell-type"/>
+<title>13. تفاصيل المكان - داكن</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { width: 100vw; margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+      .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined' !important;
+      font-weight: normal;
+      font-style: normal;
+      line-height: 1;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      font-feature-settings: 'liga';
+    }
+    body {
+      min-height: max(884px, 100dvh);
+      font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-card": "#1e2233",
+            "primary-fixed": "#dfe0ff",
+            "surface-dim": "#11131c",
+            "on-tertiary-fixed": "#3a0b00",
+            "surface-tint": "#bdc2ff",
+            "secondary-fixed-dim": "#ffba38",
+            "tertiary-fixed": "#ffdbd0",
+            "surface-container-high": "#282933",
+            "surface-bright": "#373943",
+            "tertiary": "#ffb59e",
+            "secondary-container": "#feb300",
+            "inverse-on-surface": "#2e303a",
+            "on-primary-container": "#00118c",
+            "primary-container": "#7886ff",
+            "on-secondary-container": "#6a4800",
+            "on-primary-fixed-variant": "#192dc8",
+            "on-surface": "#e1e1ef",
+            "primary": "#bdc2ff",
+            "on-tertiary-fixed-variant": "#7f2a0d",
+            "surface-variant": "#32343e",
+            "error": "#ffb4ab",
+            "on-primary-fixed": "#000965",
+            "on-tertiary": "#5e1700",
+            "surface-container-highest": "#32343e",
+            "tertiary-fixed-dim": "#ffb59e",
+            "surface-container-lowest": "#0c0e17",
+            "on-surface-variant": "#c5c5d8",
+            "on-secondary-fixed": "#281900",
+            "surface": "#11131c",
+            "on-tertiary-container": "#521300",
+            "on-background": "#e1e1ef",
+            "on-error": "#690005",
+            "surface-container": "#1d1f29",
+            "on-error-container": "#ffdad6",
+            "on-primary": "#00149e",
+            "error-container": "#93000a",
+            "surface-base": "#0f111a",
+            "surface-elevated": "#171a26",
+            "on-secondary": "#432c00",
+            "surface-container-low": "#191b24",
+            "inverse-primary": "#3a4bdf",
+            "outline": "#8f8fa1",
+            "tertiary-container": "#df714e",
+            "on-secondary-fixed-variant": "#604100",
+            "primary-fixed-dim": "#bdc2ff",
+            "background": "#11131c",
+            "inverse-surface": "#e1e1ef",
+            "secondary-fixed": "#ffdeac",
+            "outline-variant": "#454655",
+            "secondary": "#ffd799"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "title-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "headline-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "label-sm": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "label-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "display-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "display-lg-mobile": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "body-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "title-md": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"],
+            "body-lg": ["IBM Plex Sans Arabic", "IBM Plex Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+            "display-lg-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- Top App Bar -->
+<header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl border-b border-outline-variant/30 pt-safe">
+<div class="h-16 px-margin flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<button aria-label="الملف الشخصي" class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center hover:bg-surface-variant active:scale-95 transition-all">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+</svg>
+</button>
+</div>
+<h1 class="font-title-lg text-title-lg text-on-surface truncate">Weather Home</h1>
+<button aria-label="رجوع" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high active:scale-95 transition-all" onclick="history.back()">
+<svg class="w-5 h-5 fill-current transform scale-x-[-1]" viewbox="0 0 24 24">
+<path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"></path>
+</svg>
+</button>
+</div>
+</header>
+<main class="flex flex-col relative w-full px-margin pt-20 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Hero Image & Floating Badges -->
+<div class="relative w-full h-56 rounded-xl overflow-hidden shadow-lg border border-outline-variant/20 bg-surface-container">
+<img alt="مقهى سحابة" class="w-full h-full object-cover" data-alt="A sunlit modern specialty coffee shop in Riyadh featuring minimalist glass architecture, warm wooden accents, and shaded outdoor patio seating with lush potted olive trees. Soft morning sunlight filters through a pergola, creating a cozy and inviting atmosphere with subtle periwinkle and warm amber tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_8rutaVVkyq59g2TOvmWageMPVvzMHnyku6dSdRiXdZ3B0t8WuEAPQSigre8FYw-aQ4Ms4BNMJaBXOP6y5pYHpTNEO2ZAfTV5--Easi2L47H7ELGaT2i5ng_kh4yWAFl8w4G1hOIbgTlgsxtwZ0KHD22snif5-7mNkM-pZLnfd7Xp1Zv7trJcEh5_k6VEBtEuuGn1GkThjDcggSTRpeIGF_xhx08Jjj2-dEgyagFK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-surface-dim/40 to-transparent"></div>
+<!-- Top Floating Badges -->
+<div class="absolute top-3 inset-x-3 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<!-- Rating Badge -->
+<div class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-dim/80 backdrop-blur-md border border-outline-variant/30 shadow-md">
+<svg aria-hidden="true" class="w-4 h-4 text-secondary-container fill-current" viewbox="0 0 24 24">
+<path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path>
+</svg>
+<span class="font-label-lg text-label-lg text-on-surface">4.8</span>
+</div>
+<!-- Distance Badge -->
+<div class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-dim/80 backdrop-blur-md border border-outline-variant/30 shadow-md">
+<svg aria-hidden="true" class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24">
+<path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-on-surface">2.4 كم</span>
+</div>
+</div>
+<!-- Favorite Toggle -->
+<button aria-label="إضافة إلى المفضلة" class="w-9 h-9 rounded-full bg-surface-dim/80 backdrop-blur-md border border-outline-variant/30 shadow-md flex items-center justify-center text-on-surface-variant hover:text-error active:scale-90 transition-all" id="favBtn" type="button">
+<svg aria-hidden="true" class="w-5 h-5 fill-none stroke-current" id="favIcon" stroke-width="2" viewbox="0 0 24 24">
+<path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<!-- Bottom Place Title -->
+<div class="absolute bottom-3 inset-x-4 flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface">مقهى سحابة</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">مقهى • قهوة مختصة</p>
+</div>
+</div>
+<!-- Smart Weather-Linked Recommendation Card -->
+<div class="mt-space-md rounded-xl bg-surface-container border border-primary/20 p-space-md shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<svg aria-hidden="true" class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79 1.42-1.41zM4 10.5H1v2h3v-2zm9-9.95h-2V3.5h2V.55zm7.45 3.91l-1.41-1.41-1.79 1.79 1.41 1.41 1.79-1.79zm-3.21 13.7l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM20 10.5v2h3v-2h-3zm-8-5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm-1 16.95h2V19.5h-2v2.95zm-7.45-3.91l1.41 1.41 1.79-1.8-1.41-1.41-1.79 1.8z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-primary">توصية طقس وشات الذكية</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">28°م مشمس</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+        مناسب جداً للطقس المشمس اليوم (28°م) - تتوفر جلسات خارجية مظللة
+      </p>
+</div>
+</div>
+<!-- Place Information Card -->
+<div class="mt-space-md rounded-xl bg-surface-container-low border border-outline-variant/30 p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Working Hours -->
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant">ساعات العمل</span>
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-body-md text-body-md text-primary font-medium">مفتوح الآن</span>
+<span class="font-body-md text-body-md text-on-surface">• 7:00 ص - 12:00 م</span>
+</div>
+</div>
+</div>
+<!-- Address -->
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant">العنوان</span>
+<span class="font-body-md text-body-md text-on-surface">حي العليا، الرياض</span>
+</div>
+</div>
+<!-- Phone Number -->
+<div class="flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<svg aria-hidden="true" class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"></path>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant">رقم الهاتف</span>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors text-right" dir="ltr" href="tel:+966501234567">
+            +966 50 123 4567
+          </a>
+</div>
+</div>
+<button aria-label="نسخ رقم الهاتف" class="px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm border border-outline-variant/30 hover:bg-surface-variant hover:text-primary active:scale-95 transition-all shrink-0" id="copyPhoneBtn" type="button">
+        نسخ
+      </button>
+</div>
+<!-- Mini Location Map -->
+<div class="relative w-full h-32 rounded-xl bg-cover bg-center overflow-hidden border border-outline-variant/30 shadow-sm" data-location="Al Olaya, Riyadh, Saudi Arabia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcRJExl6QS4Lo7se3rVTf_zQXdUkE1E1ha6L-7CcbtNJ4GcdYp_hP4X0XeGy2Xexd3y3FBuf1ZIElUZN77_FGAyp2uRjTS7DXXIoP9aFB39TkYeLkEUAE4KwsByZVX-U0-IaplI0vjMYxMYytvxvWcQ3aLHN_Rl661HbOb4Sy8smeK7GfF59slN0MnBs8VTHU3zB24bt-c_zflgHO68e0A0YaM1q0Dy23l3mxxtAT_')">
+<div class="absolute inset-0 bg-[#0f111a]/40 backdrop-contrast-[1.1] pointer-events-none"></div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="mt-space-lg flex flex-col gap-space-sm pb-space-lg">
+<button class="w-full py-3.5 px-space-lg rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-lg shadow-primary-container/20 flex items-center justify-center gap-space-sm hover:brightness-110 active:scale-[0.98] transition-all" id="directionsBtn" type="button">
+<svg aria-hidden="true" class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M21.71 11.29l-9-9c-.39-.39-1.02-.39-1.41 0l-9 9c-.39.39-.39 1.02 0 1.41l9 9c.39.39 1.02.39 1.41 0l9-9c.39-.38.39-1.01 0-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"></path>
+</svg>
+<span>الاتجاهات</span>
+</button>
+<button class="w-full py-3.5 px-space-lg rounded-full bg-surface-container-high border border-outline-variant/40 text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-sm hover:bg-surface-variant hover:text-primary active:scale-[0.98] transition-all" id="askAiBtn" type="button">
+<svg aria-hidden="true" class="w-5 h-5 fill-primary" viewbox="0 0 24 24">
+<path d="M19 9l1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"></path>
+</svg>
+<span>اسأل الدردشة الذكية عن المكان</span>
+</button>
+</div>
+</div>
+<script>
+  (function () {
+    const favBtn = document.getElementById('favBtn');
+    const favIcon = document.getElementById('favIcon');
+    let isFav = false;
+
+    if (favBtn && favIcon) {
+      favBtn.addEventListener('click', function () {
+        isFav = !isFav;
+        if (isFav) {
+          favIcon.classList.remove('fill-none');
+          favIcon.classList.add('fill-current', 'text-error');
+        } else {
+          favIcon.classList.add('fill-none');
+          favIcon.classList.remove('fill-current', 'text-error');
+        }
+      });
+    }
+
+    const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+    if (copyPhoneBtn) {
+      copyPhoneBtn.addEventListener('click', function () {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText('+966501234567').catch(function () {});
+        }
+        const originalText = copyPhoneBtn.textContent;
+        copyPhoneBtn.textContent = 'تم النسخ';
+        setTimeout(function () {
+          copyPhoneBtn.textContent = originalText;
+        }, 1500);
+      });
+    }
+  })();
+</script></main>
+</body></html>

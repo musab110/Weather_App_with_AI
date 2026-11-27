@@ -1,0 +1,6 @@
+{
+  "name": "طقس وشات — Weather Home",
+  "description": "تطبيق ذكي لحالة الطقس اللحظية واكتشاف الأماكن القريبة مع مساعد مناخي ذكي باللغة العربية.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
